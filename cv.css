@@ -1,0 +1,133 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+    background-color: #080d0b;
+    color: white;
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    margin: 15px;
+    margin-bottom: 45px;
+}
+.meme-ligne{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    margin: 10px 2px ;
+}
+main section ul li{
+    font-size: 20px;
+}
+h3{
+    font-size: 22px;
+}
+/*contenu principale*/
+main{
+    display: flex;
+    max-width: 1100px;
+    min-height: 1200px;
+    margin: auto;
+    background-color: #f2f2f2;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+/*contenu gauche*/
+.block-gauche{
+    width: 35%;
+    color: #ffffff;
+    padding:30px 25px; 
+    background-color: #123653;
+}
+img{
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 2px solid #ffffff;
+    display: block;
+    margin: 10px auto;
+}
+.block-gauche article h2{
+      font-size: 24px;
+      margin-bottom: 40px;
+      margin-top: 20px;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #bfc7ce;
+      padding: 10px;
+}
+.block-gauche article ul{
+    list-style: none;
+}
+.block-gauche article li ul{
+    list-style:inside;
+}
+.block-gauche article ul li{
+      margin: 5px;
+      font-size: 18px;
+      line-height: 1.5;
+}
+/*contenu droite*/
+.block-droite{
+    width: 65%;
+    background-color: #f2f2f2;
+    padding: 55px 35px;
+    color: #263746;
+}
+.block-droite .nom{
+    font-size: 35px;
+    border: none;
+    margin-bottom:0;
+}
+.block-droite article h2{
+     font-size: 24px;
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #bfc7ce;
+      padding: 10px;
+}
+.block-droite article p{
+    font-size: 20px;
+    line-height: 1.5;
+    text-align: justify;
+} 
+.block-droite article ul{
+    list-style: none;
+    line-height: 1.2;
+} 
+.block-droite article li ul{
+    list-style: inside;
+    margin-left: 100px;
+    line-height: 1.5;
+} 
+.block-droite article .projet{
+    list-style: inside;
+    line-height: 1.5;
+} 
+.block-droite .loisirs{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+} 
+/*responsive mobile*/
+@media (max-width: 768px) {
+    body{
+        padding: 10px;
+    }
+    header{
+        margin-bottom: 40px;
+    }
+    main{
+        flex-direction: column;
+    }
+    .block-droite,.block-gauche{
+        width: 100%;
+    }
+}
+
+
+
